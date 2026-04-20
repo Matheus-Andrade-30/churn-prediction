@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Ambientes virtuais
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados (não versionar dados brutos grandes)
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/*.csv
+
+# Modelos serializados
+models/*.pkl
+models/*.joblib
+
+# Variáveis de ambiente
+.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Relatórios gerados
+reports/figures/*.png
+reports/figures/*.pdf
+
+venv
